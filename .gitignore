@@ -13,3 +13,6 @@ tcc_final/
 
 # arquivos gerados pelos testes
 testes/saida/
+
+# instruções locais para assistentes de IA (não versionar)
+CLAUDE.md
